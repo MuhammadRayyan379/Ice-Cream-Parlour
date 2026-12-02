@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frost & Cream | Artisan Ice-Cream Parlour</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#" class="logo">
+        Frost<span>&</span>Cream
+      </a>
+
+      <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#flavours">Flavours</a>
+        <a href="#special">Specialties</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a href="#contact" class="btn-primary">Visit Parlour</a>
+    </div>
+  </header>
+  <section class="hero" id="home">
+    <div class="container hero-container">
+      
+      <div class="hero-content">
+        <span class="badge">✨ Fresh & Handcrafted Gelato</span>
+        <h1 class="hero-title">Scoops of <span>Happiness</span> in Every Bite</h1>
+        <p class="hero-description">
+          Experience the velvety blend of artisanal flavours, churned fresh daily 
+          using 100% pure dairy and premium ingredients. Treat yourself today!
+        </p>
+        
+        <div class="hero-actions">
+          <a href="#flavours" class="btn-primary">Explore Flavours</a>
+          <a href="#about" class="btn-secondary">Our Story</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <h3>35+</h3>
+            <p>Artisan Flavours</p>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <h3>100%</h3>
+            <p>Fresh & Organic</p>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <h3>4.9★</h3>
+            <p>Loved by 10k+</p>
+          </div>
+        </div>
+      </div>
+      <div class="hero-image-wrapper">
+        <div class="hero-card">
+          <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=700&q=80" alt="Delicious Artisan Ice-Cream">
+          
+          <div class="floating-tag">
+            <span class="tag-title">🍦 Today's Special</span>
+            <strong class="tag-name">Mocha Lavender Swirl</strong>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+  <section class="about" id="about">
+    <div class="container about-container">
+      <div class="about-image-wrapper">
+        <div class="about-image-box">
+          <img src="https://images.unsplash.com/photo-1501443762994-82bd5dace89a?auto=format&fit=crop&w=700&q=80" alt="Making artisan ice cream">
+          
+          <div class="experience-badge">
+            <span class="exp-number">12+</span>
+            <span class="exp-text">Years of Churning Joy</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-content">
+        <span class="badge">📖 The Story Behind</span>
+        <h2 class="section-title">Crafting Pure Happiness in Every Single Scoop</h2>
+        
+        <p class="about-lead">
+          Founded with a simple mission: to bring back the real taste of slow-churned, authentic artisan ice cream.
+        </p>
+        
+        <p class="about-text">
+          Hum artificial flavours ya preservatives use nahi karte. Hamari har ice cream taza organic milk, roasted dry fruits, Belgian cocoa aur fresh fruits se slow-churn karke banayi jaati hai taake har bite creamy aur lazeez ho.
+        </p>
+
+     
+        <div class="about-features">
+          <div class="feature-item">
+            <div class="feature-icon">🌿</div>
+            <div>
+              <h4>100% Farm Fresh Dairy</h4>
+              <p>Ethically sourced pure milk from local organic farms.</p>
+            </div>
+          </div>
+
+          <div class="feature-item">
+            <div class="feature-icon">🍫</div>
+            <div>
+              <h4>Belgian Cocoa & Nuts</h4>
+              <p>Finest dark chocolate and slow-roasted crunchy nuts.</p>
+            </div>
+          </div>
+
+          <div class="feature-item">
+            <div class="feature-icon">🍓</div>
+            <div>
+              <h4>Zero Artificial Flavours</h4>
+              <p>Natural sweetness and fresh real fruit infusions.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+  <section class="flavours" id="flavours">
+    <div class="container">
+      
+      <div class="section-header">
+        <span class="badge">🍨 Handcrafted Goodness</span>
+        <h2 class="section-title">Our Signature Flavours</h2>
+        <p class="section-subtitle">
+          Har scoop mein authentic taste aur fresh ingredients ka behtareen blend.
+        </p>
+
+        <div class="category-tabs">
+          <button class="tab-btn active" data-filter="all">All Flavours</button>
+          <button class="tab-btn" data-filter="gelato">Artisan Gelato</button>
+          <button class="tab-btn" data-filter="nutty">Nutty & Rich</button>
+          <button class="tab-btn" data-filter="berry">Berry Delights</button>
+        </div>
+      </div>
+
+      <div class="flavours-grid">
+        
+        <div class="flavour-card" data-category="nutty">
+          <div class="card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1570197788417-0e82375c9371?auto=format&fit=crop&w=500&q=80" alt="Mocha Almond Crunch">
+            <span class="rating-badge">★ 4.9</span>
+          </div>
+          <div class="card-content">
+            <span class="card-category">Bestseller</span>
+            <h3 class="card-title">Mocha Almond Crunch</h3>
+            <p class="card-desc">Rich roasted mocha base infused with crunchy Californian almonds and cocoa swirl.</p>
+            <div class="card-footer">
+              <span class="card-price">$4.50</span>
+              <a href="#contact" class="btn-card">Order Scoop</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="flavour-card" data-category="berry">
+          <div class="card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1587314168485-3236d6710814?auto=format&fit=crop&w=500&q=80" alt="Lavender Berry Swirl">
+            <span class="rating-badge">★ 5.0</span>
+          </div>
+          <div class="card-content">
+            <span class="card-category">Parlour Special</span>
+            <h3 class="card-title">Lavender Berry Swirl</h3>
+            <p class="card-desc">Subtle floral lavender notes churned with organic wild blueberry and blackberry compote.</p>
+            <div class="card-footer">
+              <span class="card-price">$5.20</span>
+              <a href="#contact" class="btn-card">Order Scoop</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="flavour-card" data-category="gelato">
+          <div class="card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=500&q=80" alt="Belgian Dark Truffle">
+            <span class="rating-badge">★ 4.8</span>
+          </div>
+          <div class="card-content">
+            <span class="card-category">Chocolate Lover</span>
+            <h3 class="card-title">Belgian Dark Truffle</h3>
+            <p class="card-desc">70% pure imported Belgian chocolate chunks folded into velvety dark chocolate cream.</p>
+            <div class="card-footer">
+              <span class="card-price">$4.80</span>
+              <a href="#contact" class="btn-card">Order Scoop</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="flavour-card" data-category="gelato">
+          <div class="card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1579954115545-a95591f28bfc?auto=format&fit=crop&w=500&q=80" alt="Pistachio Royale">
+            <span class="rating-badge">★ 4.9</span>
+          </div>
+          <div class="card-content">
+            <span class="card-category">Artisan Gelato</span>
+            <h3 class="card-title">Pistachio Royale</h3>
+            <p class="card-desc">Authentic Sicilian roasted pistachios crushed into creamy, buttery homemade gelato.</p>
+            <div class="card-footer">
+              <span class="card-price">$5.50</span>
+              <a href="#contact" class="btn-card">Order Scoop</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="flavour-card" data-category="nutty">
+          <div class="card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1560008581-09826d1de69e?auto=format&fit=crop&w=500&q=80" alt="Salted Caramel Crisp">
+            <span class="rating-badge">★ 4.7</span>
+          </div>
+          <div class="card-content">
+            <span class="card-category">Sweet & Salty</span>
+            <h3 class="card-title">Salted Caramel Crisp</h3>
+            <p class="card-desc">Slow-caramelized brown sugar with sea salt crystals and golden waffle crispies.</p>
+            <div class="card-footer">
+              <span class="card-price">$4.60</span>
+              <a href="#contact" class="btn-card">Order Scoop</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="flavour-card" data-category="berry">
+          <div class="card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1549395156-e0c1fe6fc7a5?auto=format&fit=crop&w=500&q=80" alt="Strawberry Shortcake">
+            <span class="rating-badge">★ 4.8</span>
+          </div>
+          <div class="card-content">
+            <span class="card-category">Fruity Fresh</span>
+            <h3 class="card-title">Strawberry Shortcake</h3>
+            <p class="card-desc">Sweet fresh strawberry puree layered with baked buttery shortcake crumbles.</p>
+            <div class="card-footer">
+              <span class="card-price">$4.90</span>
+              <a href="#contact" class="btn-card">Order Scoop</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="specialties" id="special">
+    <div class="container">
+      
+      <div class="section-header">
+        <span class="badge">💎 Our Promise</span>
+        <h2 class="section-title">Why Ice Cream Lovers Choose Us</h2>
+        <p class="section-subtitle">
+          Har scoop mein khalis zaiqa, behtareen quality aur dil se banayi gayi meethas.
+        </p>
+      </div>
+
+      <div class="specialties-grid">
+        
+        <div class="specialty-card">
+          <div class="spec-icon">🍨</div>
+          <h3 class="spec-title">Small-Batch Churned</h3>
+          <p class="spec-desc">Hum har roz micro-batches mein fresh gelato banate hain taake aapko hamesha super creamy aur smooth texture milay.</p>
+        </div>
+
+        <div class="specialty-card">
+          <div class="spec-icon">🥛</div>
+          <h3 class="spec-title">100% Pure Organic Dairy</h3>
+          <p class="spec-desc">Khalis local farm milk aur fresh cream, baghair kisi powdered milk, artificial preservatives ya stabilizers ke.</p>
+        </div>
+
+        <div class="specialty-card">
+          <div class="spec-icon">🍓</div>
+          <h3 class="spec-title">Real Fruit Compotes</h3>
+          <p class="spec-desc">Synthetic syrups ke bajaye taaza strawberries, mangoes aur berries ka slow-simmered homemade fruit swirl.</p>
+        </div>
+
+        <div class="specialty-card">
+          <div class="spec-icon">🌱</div>
+          <h3 class="spec-title">Vegan & Dairy-Free</h3>
+          <p class="spec-desc">Dairy lovers ke sath sath oat milk aur coconut base se tayyar kardah tasty vegan aur lactose-free flavours.</p>
+        </div>
+
+      </div>
+
+      <div class="specialties-banner">
+        <div class="banner-content">
+          <h3>Planning a Birthday, Party or Wedding?</h3>
+          <p>Hamara live scoop station aur fresh waffle cone bar aapke events ko yaadgaar bana dega!</p>
+        </div>
+        <a href="#contact" class="btn-primary">Book Event Scoop Bar</a>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="reviews" id="reviews">
+    <div class="container">
+      
+      <div class="section-header">
+        <span class="badge">💬 Sweet Love</span>
+        <h2 class="section-title">What Our Scoop Lovers Say</h2>
+        <p class="section-subtitle">
+          Hazaaron muskurahatein aur la-tadad scoops! Dekhiye hamare regular customers kya kehte hain.
+        </p>
+      </div>
+
+      <div class="reviews-grid">
+        
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p class="review-quote">
+            "Mocha Almond Crunch ka taste bilkul extraordinary hai! Pure espresso ka depth aur roasted badam ka crunch... ab har weekend yahan aana mera routine ban chuka hai."
+          </p>
+          <div class="reviewer">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=80" alt="Sarah Ahmed">
+            <div>
+              <h4>Sarah Ahmed</h4>
+              <span>Loves: Mocha Crunch ☕</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p class="review-quote">
+            "Lavender Berry Swirl meri ab tak ki sab se favourite flavour hai. Subtle floral aroma aur fresh blueberries ka combo lajawab hai. Parlour ka aesthetic bhi bohat sukoon dah hai."
+          </p>
+          <div class="reviewer">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&q=80" alt="Hamza Tariq">
+            <div>
+              <h4>Hamza Tariq</h4>
+              <span>Loves: Lavender Berry 🫐</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p class="review-quote">
+            "Sab se achi baat yeh hai ke yahan artificial chemical flavouring nahi hoti. Asal khalis doodh, cream aur pistachio ka real zaiqa mehsoos hota hai. 10/10!"
+          </p>
+          <div class="reviewer">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&q=80" alt="Ayesha Malik">
+            <div>
+              <h4>Ayesha Malik</h4>
+              <span>Loves: Pistachio Royale 🍨</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="container contact-container">
+      
+      <div class="contact-info">
+        <span class="badge">📍 Visit Our Parlour</span>
+        <h2 class="section-title">Drop by for a Scoop or Say Hello!</h2>
+        <p class="contact-desc">
+          Koi sawaal ho ya birthday party/event ke liye catering book karni ho? Humein message karein ya seedha parlour tashreef layein.
+        </p>
+
+        <div class="info-blocks">
+          <div class="info-item">
+            <span class="info-icon">🕒</span>
+            <div>
+              <h4>Parlour Timings</h4>
+              <p>Monday - Friday: 1:00 PM – 11:30 PM</p>
+              <p>Saturday - Sunday: 12:00 PM – 1:00 AM</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <span class="info-icon">📍</span>
+            <div>
+              <h4>Our Location</h4>
+              <p>Shop #14, Gelato Boulevard, Food Street, Phase 5</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <span class="info-icon">📞</span>
+            <div>
+              <h4>Direct Contact</h4>
+              <p>Phone: +92 300 1234567</p>
+              <p>Email: hello@frostandcream.com</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form-card">
+        <h3>Send us a Message</h3>
+        <p class="form-subtitle">Hamari team jald aapse rabta karegi.</p>
+        
+        <form class="contact-form" onsubmit="return false;">
+          <div class="form-group">
+            <label>Full Name</label>
+            <input type="text" placeholder="Aapka pura naam" required>
+          </div>
+
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" placeholder="name@example.com" required>
+          </div>
+
+          <div class="form-group">
+            <label>Subject / Reason</label>
+            <select>
+              <option value="event">Birthday / Party Catering Inquiry</option>
+              <option value="preorder">Pre-order Party Tubs</option>
+              <option value="suggest">Suggest a New Flavour</option>
+              <option value="feedback">General Feedback</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>Your Message</label>
+            <textarea rows="4" placeholder="Apna message yahan likhein..."></textarea>
+          </div>
+
+          <button type="submit" class="btn-primary form-btn">Send Message 🍦</button>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-container">
+      
+      <div class="footer-col brand-col">
+        <a href="#" class="logo footer-logo">
+          Frost<span>&</span>Cream
+        </a>
+        <p class="footer-about">
+          Crafting the finest small-batch artisan ice creams and gelatos using 100% pure organic dairy and fresh natural ingredients.
+        </p>
+        <div class="social-links">
+          <a href="#" title="Instagram">📸</a>
+          <a href="#" title="Facebook">📘</a>
+          <a href="#" title="Twitter">🐦</a>
+          <a href="#" title="TikTok">🎵</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">Our Story</a></li>
+          <li><a href="#flavours">Signature Flavours</a></li>
+          <li><a href="#special">Specialties</a></li>
+          <li><a href="#reviews">Customer Reviews</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Top Scoops</h4>
+        <ul class="footer-links">
+          <li><a href="#flavours">Mocha Almond Crunch</a></li>
+          <li><a href="#flavours">Lavender Berry Swirl</a></li>
+          <li><a href="#flavours">Belgian Dark Truffle</a></li>
+          <li><a href="#flavours">Pistachio Royale</a></li>
+          <li><a href="#flavours">Salted Caramel Crisp</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Sweet Club</h4>
+        <p class="footer-small">Subscribe karein aur apne first visit par free extra scoop claim karein!</p>
+        <div class="newsletter-box">
+          <input type="email" placeholder="Your email...">
+          <button class="btn-primary btn-newsletter">Join</button>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-content">
+        <p>© 2026 Frost & Cream Ice-Cream Parlour. All rights reserved.</p>
+        <a href="#home" class="back-to-top">Back to Top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
